@@ -77,14 +77,14 @@ addByFour(5); // => should return 9
 // CHALLENGE 4
 function once(func) {
   let called = false;
-  let result;
+  let output;
 
   function callOnce(input) {
     if (!called) {
       called = true;
-      result = func(input);
+      output = func(input);
     }
-    return result;
+    return output;
   }
 
   return callOnce;
